@@ -1,4 +1,4 @@
-Welcome to the individuals-reliefs-api!
+Welcome to the Individuals Reliefs API!
 
 
-Changelog...
+[Changelog](https://github.com/hmrc/individuals-reliefs-api/wiki/Changelog)
